@@ -1,0 +1,17 @@
+/* Hapus semua warna kuning di menu aktif dan yang terbuka */
+.nav-sidebar .nav-link.active,
+.nav-sidebar .menu-open > .nav-link {
+    background-color: transparent !important;
+    color: #fff !important; /* sesuaikan warna teks default */
+}
+
+/* Hapus tanda panah yang berubah warna */
+.nav-sidebar .menu-open > .nav-link i.right {
+    color: #fff !important;
+}
+
+/* Hapus background submenu aktif */
+.nav-treeview .nav-link.active {
+    background-color: transparent !important;
+    color: #fff !important;
+}
